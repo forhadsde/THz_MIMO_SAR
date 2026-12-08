@@ -2,6 +2,8 @@
 
 Md Forhadul Islam, London
 
+**Report (IEEE style, PDF):** [Islam_THz_MIMO_SAR_Warm_Start_Report.pdf](Islam_THz_MIMO_SAR_Warm_Start_Report.pdf)
+
 This is a small study I did on top of the paper by Saleh, Kahl, Haring Bolívar and Kolb, *Direct Detection of Object Parameters From Raw Data in MIMO-SAR Imaging at 235 to 270 GHz via Inverse Simulation* (IEEE Journal of Microwaves, 2026, [doi:10.1109/JMW.2025.3627070](https://doi.org/10.1109/JMW.2025.3627070)), using their public code [InverseThzSim](https://github.com/memamsaleh/InverseThzSim).
 
 Their method estimates the position and size of an object directly from the raw radar data by matching a differentiable simulation to the measurement. Each step needs a few full simulations and the position search starts from a fixed value. I wanted to see two things:
